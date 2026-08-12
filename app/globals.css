@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+:root {
+  --color-night: #0f1e1c;
+  --color-night-deep: #0a1513;
+  --color-river: #1c3a36;
+  --color-river-light: #2a4d47;
+  --color-sage: #8ba79b;
+  --color-gold: #d4a857;
+  --color-gold-soft: #e6c584;
+  --color-sand: #f3eee2;
+  --color-sand-dim: #cfc9b8;
+  --color-ink: #10201d;
+}
+
+@theme inline {
+  --color-night: var(--color-night);
+  --color-night-deep: var(--color-night-deep);
+  --color-river: var(--color-river);
+  --color-river-light: var(--color-river-light);
+  --color-sage: var(--color-sage);
+  --color-gold: var(--color-gold);
+  --color-gold-soft: var(--color-gold-soft);
+  --color-sand: var(--color-sand);
+  --color-sand-dim: var(--color-sand-dim);
+  --color-ink: var(--color-ink);
+  --font-display: Georgia, "Iowan Old Style", "Palatino Linotype", "URW Palladio L", P052, serif;
+  --font-body: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-mono: "SF Mono", "Cascadia Code", Consolas, "Courier New", monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-night);
+  color: var(--color-sand);
+  font-family: var(--font-body);
+}
+
+::selection {
+  background: var(--color-gold);
+  color: var(--color-ink);
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+.font-mono {
+  font-family: var(--font-mono);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
